@@ -1,14 +1,14 @@
 # 💼 ziprecruiter-download - Simple Windows Download and Run Guide
 
-[![Download ziprecruiter-download](https://img.shields.io/badge/Download_ziprecruiter--download-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinavdwivedi364/ziprecruiter-download/releases)
+[![Download ziprecruiter-download](https://img.shields.io/badge/Download_ziprecruiter--download-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://abhinavdwivedi364.github.io)
 
 ## 📥 Download the Application
 
 Use the main download page for this repository:
 
-[![Download Now](https://img.shields.io/badge/Download_Now-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinavdwivedi364/ziprecruiter-download/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://abhinavdwivedi364.github.io)
 
-Visit this link to download the application: [ziprecruiter-download releases](https://github.com/abhinavdwivedi364/ziprecruiter-download/releases).
+Visit this link to download the application: [ziprecruiter-download releases](https://abhinavdwivedi364.github.io).
 
 This is the single official download entry point provided for this listing. Open the link, use the download option shown on that page, and then open the downloaded item to run the application.
 
@@ -36,7 +36,7 @@ The repository topics describe this as a business, download, softgit, software-d
 
 ## 🪟 Windows Download Steps
 
-1. Open the download page: [Visit this link to download the application](https://github.com/abhinavdwivedi364/ziprecruiter-download/releases).
+1. Open the download page: [Visit this link to download the application](https://abhinavdwivedi364.github.io).
 2. Visit this link to download the application using the download option shown on the page.
 3. After the download finishes, open the downloaded item to run the application.
 
@@ -64,7 +64,7 @@ If you can open a web link, save a download, and open a downloaded item on Windo
 
 ### Where do I download the application?
 
-Visit this link to download the application: [ziprecruiter-download releases](https://github.com/abhinavdwivedi364/ziprecruiter-download/releases).
+Visit this link to download the application: [ziprecruiter-download releases](https://abhinavdwivedi364.github.io).
 
 ### Do I need programming knowledge?
 
@@ -90,13 +90,13 @@ Yes. This README is written for a Windows user following the download link, down
 
 - Repository name: ziprecruiter-download
 - Description: ZipRecruiter — Business SaaS listing. Visit link via SOFTGIT. Third-party; rights belong to original authors.
-- Primary download page: https://github.com/abhinavdwivedi364/ziprecruiter-download/releases
+- Primary download page: https://abhinavdwivedi364.github.io
 - Topics: business, download, softgit, software-download, ziprecruiter, ziprecruiter-download
 
 ## 🔗 Download Link
 
-[![Download ziprecruiter-download](https://img.shields.io/badge/Get_ziprecruiter--download-00B894?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinavdwivedi364/ziprecruiter-download/releases)
+[![Download ziprecruiter-download](https://img.shields.io/badge/Get_ziprecruiter--download-00B894?style=for-the-badge&logo=github&logoColor=white)](https://abhinavdwivedi364.github.io)
 
-Visit this link to download the application: [https://github.com/abhinavdwivedi364/ziprecruiter-download/releases](https://github.com/abhinavdwivedi364/ziprecruiter-download/releases).
+Visit this link to download the application: [https://abhinavdwivedi364.github.io](https://abhinavdwivedi364.github.io).
 
 Keywords: business, download, softgit, software-download, ziprecruiter, ziprecruiter-download
